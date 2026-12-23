@@ -29,13 +29,6 @@ This creates a **NOS Cinemas** device with one sensor per movie currently in the
 
 If movies or ratings look wrong, open the integration in **Devices & services**, choose **Download diagnostics** from its menu, and attach the file to an issue. It lists every movie, its rating, and the last error from the cinema catalog.
 
-### Moved repository
-
-This integration used to live at `Xkynar/popcorn-picker`, which is now the [Popcorn Picker Android app](https://github.com/Xkynar/popcorn-picker). If you installed it through HACS before the move, HACS may still look for updates at the old address:
-
-1. In HACS, remove the old **Popcorn Picker** repository. Keep its entry in **Devices & services**, so your settings and entities stay.
-2. Follow the [HACS steps](#hacs-recommended) again with the new address, then restart Home Assistant.
-
 ### Upgrading from 1.x
 
 Version 2.0 renames the integration's domain from `popcorn-picker` to `popcorn_picker` (Home Assistant doesn't allow hyphens in domains). After updating:
