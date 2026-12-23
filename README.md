@@ -8,7 +8,7 @@ This custom integration provides information about current in-theater movies (cu
 
 ### HACS (recommended)
 1. In HACS, open the menu (⋮) → **Custom repositories**.
-2. Add `https://github.com/Xkynar/popcorn-picker` with type **Integration**.
+2. Add `https://github.com/Xkynar/popcorn-picker-ha` with type **Integration**.
 3. Install **Popcorn Picker** and restart Home Assistant.
 
 ### Manual
@@ -28,6 +28,13 @@ This creates a **NOS Cinemas** device with one sensor per movie currently in the
 ### Troubleshooting
 
 If movies or ratings look wrong, open the integration in **Devices & services**, choose **Download diagnostics** from its menu, and attach the file to an issue. It lists every movie, its rating, and the last error from the cinema catalog.
+
+### Moved repository
+
+This integration used to live at `Xkynar/popcorn-picker`, which is now the [Popcorn Picker Android app](https://github.com/Xkynar/popcorn-picker). If you installed it through HACS before the move, HACS may still look for updates at the old address:
+
+1. In HACS, remove the old **Popcorn Picker** repository. Keep its entry in **Devices & services**, so your settings and entities stay.
+2. Follow the [HACS steps](#hacs-recommended) again with the new address, then restart Home Assistant.
 
 ### Upgrading from 1.x
 
