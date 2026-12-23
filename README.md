@@ -8,7 +8,7 @@ This custom integration provides information about current in-theater movies (cu
 
 ### HACS (recommended)
 1. In HACS, open the menu (⋮) → **Custom repositories**.
-2. Add `https://github.com/Xkynar/popcorn-picker` with type **Integration**.
+2. Add `https://github.com/Xkynar/popcorn-picker-ha` with type **Integration**.
 3. Install **Popcorn Picker** and restart Home Assistant.
 
 ### Manual

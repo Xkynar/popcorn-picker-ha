@@ -4,11 +4,11 @@
   "codeowners": ["@Xkynar"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/Xkynar/popcorn-picker",
+  "documentation": "https://github.com/Xkynar/popcorn-picker-ha",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Xkynar/popcorn-picker/issues",
+  "issue_tracker": "https://github.com/Xkynar/popcorn-picker-ha/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "2.0.0"
+  "version": "2.0.1"
 }
